@@ -160,10 +160,10 @@
     const GU_EN = {'종로구':'Jongno','중구':'Jung','마포구':'Mapo','용산구':'Yongsan','성동구':'Seongdong','광진구':'Gwangjin','동대문구':'Dongdaemun','중랑구':'Jungnang','성북구':'Seongbuk','강북구':'Gangbuk','노원구':'Nowon','도봉구':'Dobong','영등포구':'Yeongdeungpo','동작구':'Dongjak','관악구':'Gwanak','금천구':'Geumcheon','강남구':'Gangnam','서초구':'Seocho','송파구':'Songpa','강동구':'Gangdong','은평구':'Eunpyeong','서대문구':'Seodaemun','강서구':'Gangseo','양천구':'Yangcheon','구로구':'Guro'};
     const guLabel = g => (LANG==='en' ? (GU_EN[g]||g) : g);
     function kindEn(k) {
-      if (!k) return 'Korean Stew';
-      const pairs = [['순두부','Soft Tofu Stew'],['청국장','Cheonggukjang Stew'],['부대','Army Stew'],['김치','Kimchi Stew'],['된장','Soybean Paste Stew'],['동태','Pollock Stew'],['비지','Okara Stew'],['콩비지','Okara Stew'],['짜글이','Braised Pork Stew']];
+      if (!k) return 'Korean Noodles';
+      const pairs = [['콩국수','Soy Milk Noodles'],['막국수','Buckwheat Noodles'],['평양냉면','Pyongyang Cold Noodles'],['함흥냉면','Hamheung Cold Noodles'],['물냉면','Cold Broth Noodles'],['비빔냉면','Spicy Cold Noodles'],['냉면','Cold Noodles'],['손칼국수','Hand-cut Kalguksu'],['칼국수','Kalguksu'],['수제비','Sujebi'],['잔치국수','Anchovy Noodles'],['멸치국수','Anchovy Noodles'],['비빔국수','Spicy Mixed Noodles'],['열무국수','Radish Cold Noodles'],['어탕국수','Fish Broth Noodles'],['우동','Udon'],['쫄면','Spicy Chewy Noodles'],['밀면','Wheat Cold Noodles'],['국수','Korean Noodles'],['김밥','Gimbap']];
       for (const [ko, en] of pairs) if (k.includes(ko)) return en;
-      return 'Korean Stew';
+      return 'Korean Noodles';
     }
     let LANG = 'ko';
     try { if (localStorage.getItem('guksu_lang') === 'en') LANG = 'en'; } catch(_) {}

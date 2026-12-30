@@ -5864,5 +5864,293 @@
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Jungnang — around ₩5,000 (Good Price Certified (gov)). Closed: Mon. Verified open on Google Maps.",
     "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gy_gs_0",
+    "name": "등촌샤브칼국수 본점",
+    "sub": "칼국수 · 경기도 고양시 일산동구 무궁화로 118 1 층",
+    "price": 10000,
+    "priceText": "칼국수 10,000원 (추정 · 방문 전 확인)",
+    "trap": "공식 지정(모범음식점) · 구글 영업 중 확인. 칼국수 10,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 4.3/5",
+    "verdict": "모범음식점 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30 · 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "일산동 · 칼국수 10,000원 (추정가 · 방문 전 확인)",
+    "tel": "+82 31-906-7357",
+    "mapUrl": "https://maps.google.com/?cid=16813450663294603986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=16813450663294603986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "모범음식점",
+    "badgeKind": "info",
+    "kind": "칼국수",
+    "dong": "일산동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "월요일: 오전 11:00 ~ 오후 9:30 · 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_gs_1",
+    "name": "마음한끼 밥n국수",
+    "sub": "잔치국수 6,900원, 콩나물비빔밥 6,900원 · 경기도 고양시 덕양구 행신동 서정마을2로 2",
+    "price": 6900,
+    "priceText": "6,900원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 잔치국수 6,900원, 콩나물비빔밥 6,900원 6,900원 (공공데이터 기준).",
+    "rating": "구글 4.6/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30 · 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "행신동 · 잔치국수 6,900원, 콩나물비빔밥 6,900원 6,900원 (공공데이터 기준)",
+    "tel": "+82 31-972-0033",
+    "mapUrl": "https://maps.google.com/?cid=15048569588773772922&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=15048569588773772922&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "착한가격 · 6,900원",
+    "badgeKind": "good",
+    "kind": "잔치국수 6,900원, 콩나물비빔밥 6,900원",
+    "dong": "행신동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5",
+    "enHours": "월요일: 오전 11:00 ~ 오후 9:30 · 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩6,900 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_gs_2",
+    "name": "옛날칼국수",
+    "sub": "칼국수 5,000원, 왕만두 4,000원 · 경기도 고양시 일산동구 정발산동 1133-8번지 1층",
+    "price": 5000,
+    "priceText": "5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 5,000원, 왕만두 4,000원 5,000원 (공공데이터 기준).",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00 · 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "일산동 · 칼국수 5,000원, 왕만두 4,000원 5,000원 (공공데이터 기준)",
+    "tel": "+82 31-922-0277",
+    "mapUrl": "https://maps.google.com/?cid=17465292101146025065&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=17465292101146025065&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "착한가격 · 5,000원",
+    "badgeKind": "good",
+    "kind": "칼국수 5,000원, 왕만두 4,000원",
+    "dong": "일산동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "월요일: 오전 11:00 ~ 오후 9:00 · 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩5,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_gs_3",
+    "name": "오직 손칼국수",
+    "sub": "들깨칼국수(2인) 20,000원 · 경기도 고양시 일산동구 중앙로 1130",
+    "price": 10000,
+    "priceText": "10,000원 (2인 20,000원 기준)",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 들깨칼국수(2인) 20,000원 10,000원 (공공데이터 기준).",
+    "rating": "구글 4.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 7:30 · 화요일: 오전 11:00 ~ 오후 7:30 …",
+    "menu": "일산동 · 들깨칼국수(2인) 20,000원 10,000원 (공공데이터 기준)",
+    "tel": "+82 31-906-0551",
+    "mapUrl": "https://maps.google.com/?cid=10842029350520334374&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=10842029350520334374&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "착한가격 · 10,000원",
+    "badgeKind": "good",
+    "kind": "들깨칼국수(2인) 20,000원",
+    "dong": "일산동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "월요일: 오전 11:00 ~ 오후 7:30 · 화요일: 오전 11:00 ~ 오후 7:30 …",
+    "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_gs_4",
+    "name": "오케이칼국수",
+    "sub": "칼국수 · 경기도 고양시 일산동구 고봉로770번길 26-4",
+    "price": 10000,
+    "priceText": "칼국수 10,000원 (추정 · 방문 전 확인)",
+    "trap": "공식 지정(모범음식점) · 구글 영업 중 확인. 칼국수 10,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 4.6/5",
+    "verdict": "모범음식점 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:00 · 화요일: 오전 11:00 ~ 오후 8:00 …",
+    "menu": "일산동 · 칼국수 10,000원 (추정가 · 방문 전 확인)",
+    "tel": "+82 31-977-3608",
+    "mapUrl": "https://maps.google.com/?cid=15843969251926478943&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=15843969251926478943&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "모범음식점",
+    "badgeKind": "info",
+    "kind": "칼국수",
+    "dong": "일산동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5",
+    "enHours": "월요일: 오전 11:00 ~ 오후 8:00 · 화요일: 오전 11:00 ~ 오후 8:00 …",
+    "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_gs_5",
+    "name": "일산칼국수 본점",
+    "sub": "칼국수 · 경기도 고양시 일산동구 경의로 467",
+    "price": 10000,
+    "priceText": "칼국수 10,000원 (추정 · 방문 전 확인)",
+    "trap": "공식 지정(모범음식점) · 구글 영업 중 확인. 칼국수 10,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 4.2/5",
+    "verdict": "모범음식점 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 8:00 · 화요일: 오전 10:00 ~ 오후 8:00 …",
+    "menu": "일산동 · 칼국수 10,000원 (추정가 · 방문 전 확인)",
+    "tel": "+82 31-903-2208",
+    "mapUrl": "https://maps.google.com/?cid=2010209636882883274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=2010209636882883274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "모범음식점",
+    "badgeKind": "info",
+    "kind": "칼국수",
+    "dong": "일산동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5",
+    "enHours": "월요일: 오전 10:00 ~ 오후 8:00 · 화요일: 오전 10:00 ~ 오후 8:00 …",
+    "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_gs_6",
+    "name": "진국수",
+    "sub": "잔치국수 7,000원 · 경기도 고양시 덕양구 성사동 502-7",
+    "price": 7000,
+    "priceText": "7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 잔치국수 7,000원 7,000원 (공공데이터 기준).",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:30 ~ 오후 7:30 · 화요일: 오전 11:30 ~ 오후 7:30 …",
+    "menu": "성사동 · 잔치국수 7,000원 7,000원 (공공데이터 기준)",
+    "tel": "+82 31-966-9440",
+    "mapUrl": "https://maps.google.com/?cid=11111861650190710000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=11111861650190710000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "착한가격 · 7,000원",
+    "badgeKind": "good",
+    "kind": "잔치국수 7,000원",
+    "dong": "성사동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "월요일: 오전 11:30 ~ 오후 7:30 · 화요일: 오전 11:30 ~ 오후 7:30 …",
+    "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩7,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_gs_7",
+    "name": "청정바지락칼국수",
+    "sub": "칼국수 · 경기도 고양시 일산동구 정발산동 1148",
+    "price": 10000,
+    "priceText": "칼국수 10,000원 (추정 · 방문 전 확인)",
+    "trap": "공식 지정(모범음식점) · 구글 영업 중 확인. 칼국수 10,000원 (추정가 · 방문 전 확인).",
+    "rating": "구글 4/5",
+    "verdict": "모범음식점 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00 · 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "일산동 · 칼국수 10,000원 (추정가 · 방문 전 확인)",
+    "tel": "+82 31-912-7676",
+    "mapUrl": "https://maps.google.com/?cid=7320498098047719836&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=7320498098047719836&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "모범음식점",
+    "badgeKind": "info",
+    "kind": "칼국수",
+    "dong": "일산동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "월요일: 오전 11:00 ~ 오후 10:00 · 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
+  },
+  {
+    "id": "gy_gs_8",
+    "name": "홍두깨손칼국수",
+    "sub": "칼국수 6,000원, 잔치국수 5,000원 · 1층, 771-1 장항동 일산동구 고양시 경기도",
+    "price": 6000,
+    "priceText": "6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 6,000원, 잔치국수 5,000원 6,000원 (공공데이터 기준).",
+    "rating": "구글 4.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 8:00 · 화요일: 오전 10:30 ~ 오후 8:00 …",
+    "menu": "장항동 · 칼국수 6,000원, 잔치국수 5,000원 6,000원 (공공데이터 기준)",
+    "tel": "+82 31-907-8855",
+    "mapUrl": "https://maps.google.com/?cid=11036768369836626136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "카카오맵",
+    "sources": [
+      {
+        "label": "구글맵 ↗",
+        "url": "https://maps.google.com/?cid=11036768369836626136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      }
+    ],
+    "gu": "고양·일산",
+    "badge": "착한가격 · 6,000원",
+    "badgeKind": "good",
+    "kind": "칼국수 6,000원, 잔치국수 5,000원",
+    "dong": "장항동",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5",
+    "enHours": "월요일: 오전 10:30 ~ 오후 8:00 · 화요일: 오전 10:30 ~ 오후 8:00 …",
+    "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩6,000 · Verified operational on Google Maps.",
+    "enStatus": "Operational"
   }
 ]

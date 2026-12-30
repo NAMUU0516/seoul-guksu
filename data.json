@@ -27,7 +27,8 @@
     "enRating": "Google 3.3/5 (21 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-torn Dough Soup (Sujebi) in Gangnam — around ₩7,500 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_1",
@@ -54,7 +55,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Gangnam — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_2",
@@ -81,7 +83,8 @@
     "enRating": "Google 3.5/5 (6 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Gangnam — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_3",
@@ -111,7 +114,8 @@
     "enRating": "Google 3/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Gangnam — around ₩6,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_4",
@@ -141,7 +145,8 @@
     "enRating": "Google 4.5/5 (15 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Gangnam — around ₩6,500 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_5",
@@ -170,7 +175,8 @@
     "enRating": "Google 4.3/5 (39 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangnam — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_6",
@@ -197,7 +203,8 @@
     "enRating": "Google 4.7/5 (33 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Gangnam — around ₩7,900 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_7",
@@ -224,7 +231,8 @@
     "enRating": "Google 3.9/5 (215 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Gangnam — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_8",
@@ -251,7 +259,8 @@
     "enRating": "Google 4/5 (452 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Gangnam — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_9",
@@ -278,7 +287,8 @@
     "enRating": "Google 4.7/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangnam — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_10",
@@ -305,7 +315,8 @@
     "enRating": "Google 4.2/5 (6 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_11",
@@ -332,7 +343,8 @@
     "enRating": "Google 4/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Chewy Spicy Noodles (Jjolmyeon) in Gangnam — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_12",
@@ -361,7 +373,8 @@
     "enRating": "Google 4.1/5 (33 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangnam — around ₩7,000 (Good Price Certified (gov)). Closed: Sat. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_13",
@@ -388,7 +401,8 @@
     "enRating": "Google 4.1/5 (157 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Gangnam — around ₩11,000 (Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_14",
@@ -415,7 +429,8 @@
     "enRating": "Google 4.8/5 (11 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Udon Noodles in Gangnam — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_15",
@@ -442,7 +457,8 @@
     "enRating": "Google 4.1/5 (53 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Gangnam — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_17",
@@ -469,7 +485,8 @@
     "enRating": "Google 4.2/5 (13 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Korean Noodles (Guksu) in Gangdong — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_18",
@@ -499,7 +516,8 @@
     "enRating": "Google 4.3/5 (21 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangdong — around ₩7,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_19",
@@ -526,7 +544,8 @@
     "enRating": "Google 3/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Spicy Mixed Noodles (Bibim-guksu) in Gangdong — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_20",
@@ -553,7 +572,8 @@
     "enRating": "Google 3/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Korean Noodles (Guksu) in Gangdong — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_21",
@@ -582,7 +602,8 @@
     "enRating": "Google 4.3/5 (301 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangdong — around ₩9,000 (Centennial Store (gov)). Closed: Tue. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_22",
@@ -609,7 +630,8 @@
     "enRating": "Google 4.3/5 (144 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Gangdong — around ₩6,900 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_23",
@@ -639,7 +661,8 @@
     "enRating": "Google rating not listed",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Gangbuk — around ₩6,500 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_24",
@@ -668,7 +691,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangbuk — around ₩8,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_25",
@@ -695,7 +719,8 @@
     "enRating": "Google 4.1/5 (18 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Gangbuk — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_26",
@@ -722,7 +747,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangbuk — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_27",
@@ -751,7 +777,8 @@
     "enRating": "Google 4.3/5 (217 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Gangseo — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_28",
@@ -780,7 +807,8 @@
     "enRating": "Google 4.2/5 (144 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangseo — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_29",
@@ -807,7 +835,8 @@
     "enRating": "Google 4.6/5 (196 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangseo — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_30",
@@ -834,7 +863,8 @@
     "enRating": "Google 3/5 (4 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangseo — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_32",
@@ -861,7 +891,8 @@
     "enRating": "Google 4.3/5 (485 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Cold Noodles (Naengmyeon) in Gangseo — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_33",
@@ -890,7 +921,8 @@
     "enRating": "Google rating not listed",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soy Milk Cold Noodles (Kongguksu) in Gangseo — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_34",
@@ -917,7 +949,8 @@
     "enRating": "Google 3.8/5 (4 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangseo — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_35",
@@ -944,7 +977,8 @@
     "enRating": "Google 4.4/5 (11 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangseo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_36",
@@ -973,7 +1007,8 @@
     "enRating": "Google 4.4/5 (149 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gangseo — around ₩7,000 (Good Price Certified (gov)). Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_37",
@@ -1000,7 +1035,8 @@
     "enRating": "Google 5/5 (9 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Gangseo — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_38",
@@ -1027,7 +1063,8 @@
     "enRating": "Google 4.6/5 (34 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gwanak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_39",
@@ -1054,7 +1091,8 @@
     "enRating": "Google 4.3/5 (219 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gwanak — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_40",
@@ -1083,7 +1121,8 @@
     "enRating": "Google 4.4/5 (12 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Gwanak — around ₩6,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_42",
@@ -1112,7 +1151,8 @@
     "enRating": "Google 4.2/5 (206 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gwanak — around ₩7,000 (Good Price Certified (gov)). Closed: Sat. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_43",
@@ -1139,7 +1179,8 @@
     "enRating": "Google 5/5 (130 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gwanak — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_44",
@@ -1169,7 +1210,8 @@
     "enRating": "Google 4.4/5 (271 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gwanak — around ₩7,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_45",
@@ -1196,7 +1238,8 @@
     "enRating": "Google 4/5 (84 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Gwanak — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_46",
@@ -1223,7 +1266,8 @@
     "enRating": "Google 3.5/5 (51 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Gwanak — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_47",
@@ -1250,7 +1294,8 @@
     "enRating": "Google 4.2/5 (456 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Broth Noodles (Mul-naengmyeon) in Gwanak — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_48",
@@ -1279,7 +1324,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gwanak — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_49",
@@ -1306,7 +1352,8 @@
     "enRating": "Google rating not listed",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Gwanak — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_50",
@@ -1335,7 +1382,8 @@
     "enRating": "Google 4.3/5 (499 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Gwanak — around ₩7,000 (Good Price Certified (gov)). Closed: Wed. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_51",
@@ -1362,7 +1410,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gwanak — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_52",
@@ -1391,7 +1440,8 @@
     "enRating": "Google 4.5/5 (296 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-torn Dough Soup (Sujebi) in Gwanak — around ₩8,500 (Good Price Certified (gov)). Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_53",
@@ -1421,7 +1471,8 @@
     "enRating": "Google 4.8/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Chewy Spicy Noodles (Jjolmyeon) in Gwanak — around ₩5,500 (Good Price Certified (gov)). Closed: Fri, Sat. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_54",
@@ -1448,7 +1499,8 @@
     "enRating": "Google 4.6/5 (36 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Gwanak — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_55",
@@ -1475,7 +1527,8 @@
     "enRating": "Google 4.5/5 (53 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gwanak — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_56",
@@ -1502,7 +1555,8 @@
     "enRating": "Google 4/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Gwanak — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_57",
@@ -1529,7 +1583,8 @@
     "enRating": "Google 4.3/5 (862 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Cold Broth Noodles (Mul-naengmyeon) in Gwanak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_58",
@@ -1556,7 +1611,8 @@
     "enRating": "Google 5/5 (10 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Korean Noodles (Guksu) in Gwanak — around ₩7,900 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_59",
@@ -1583,7 +1639,8 @@
     "enRating": "Google 4/5 (267 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Gwanak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_60",
@@ -1612,7 +1669,8 @@
     "enRating": "Google 4.4/5 (101 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Gwanak — around ₩6,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_61",
@@ -1639,7 +1697,8 @@
     "enRating": "Google 5/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Gwanak — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_63",
@@ -1666,7 +1725,8 @@
     "enRating": "Google 4.3/5 (70 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Gwangjin — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_64",
@@ -1695,7 +1755,8 @@
     "enRating": "Google 4.5/5 (180 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Gwangjin — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_65",
@@ -1722,7 +1783,8 @@
     "enRating": "Google 3.9/5 (10 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cold Noodles (Naengmyeon) in Gwangjin — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_66",
@@ -1749,7 +1811,8 @@
     "enRating": "Google 4/5 (37 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Gwangjin — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_67",
@@ -1776,7 +1839,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cold Noodles (Naengmyeon) in Gwangjin — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_68",
@@ -1803,7 +1867,8 @@
     "enRating": "Google 4.3/5 (38 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Gwangjin — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_69",
@@ -1830,7 +1895,8 @@
     "enRating": "Google 5/5 (7 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Guro — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_72",
@@ -1857,7 +1923,8 @@
     "enRating": "Google 3.8/5 (8 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Guro — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_73",
@@ -1884,7 +1951,8 @@
     "enRating": "Google 2.6/5 (13 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Guro — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_74",
@@ -1911,7 +1979,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Guro — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_75",
@@ -1938,7 +2007,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Guro — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_76",
@@ -1965,7 +2035,8 @@
     "enRating": "Google 4.3/5 (34 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Guro — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_77",
@@ -1992,7 +2063,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cold Noodles (Naengmyeon) in Guro — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_78",
@@ -2019,7 +2091,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Korean Noodles (Guksu) in Guro — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_79",
@@ -2046,7 +2119,8 @@
     "enRating": "Google 4.1/5 (159 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Guro — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_80",
@@ -2073,7 +2147,8 @@
     "enRating": "Google 4.9/5 (13 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cold Noodles (Naengmyeon) in Guro — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_81",
@@ -2100,7 +2175,8 @@
     "enRating": "Google 4.5/5 (8 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Korean Noodles (Guksu) in Guro — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_82",
@@ -2127,7 +2203,8 @@
     "enRating": "Google 4.6/5 (15 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Guro — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_83",
@@ -2154,7 +2231,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Guro — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_84",
@@ -2181,7 +2259,8 @@
     "enRating": "Google 4.1/5 (8 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cold Noodles (Naengmyeon) in Guro — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_85",
@@ -2208,7 +2287,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cold Noodles (Naengmyeon) in Geumcheon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_86",
@@ -2238,7 +2318,8 @@
     "enRating": "Google 4.9/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Geumcheon — around ₩5,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_87",
@@ -2268,7 +2349,8 @@
     "enRating": "Google 4.9/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Geumcheon — around ₩5,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_88",
@@ -2297,7 +2379,8 @@
     "enRating": "Google 4.8/5 (20 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Geumcheon — around ₩6,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_89",
@@ -2324,7 +2407,8 @@
     "enRating": "Google 5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Korean Noodles (Guksu) in Geumcheon — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_90",
@@ -2351,7 +2435,8 @@
     "enRating": "Google 3.9/5 (58 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Geumcheon — around ₩3,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_91",
@@ -2378,7 +2463,8 @@
     "enRating": "Google 3.3/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cold Noodles (Naengmyeon) in Geumcheon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_92",
@@ -2405,7 +2491,8 @@
     "enRating": "Google 3.8/5 (212 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Korean Noodles (Guksu) in Nowon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_93",
@@ -2432,7 +2519,8 @@
     "enRating": "Google 4.3/5 (23 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Nowon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_94",
@@ -2461,7 +2549,8 @@
     "enRating": "Google 4.4/5 (39 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Nowon — around ₩3,500 (Good Price Certified (gov)). Closed: Thu. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_95",
@@ -2490,7 +2579,8 @@
     "enRating": "Google 4.3/5 (112 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Nowon — around ₩5,000 (Good Price Certified (gov)). Closed: Wed. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_96",
@@ -2517,7 +2607,8 @@
     "enRating": "Google 4.2/5 (455 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Nowon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_97",
@@ -2544,7 +2635,8 @@
     "enRating": "Google 4.4/5 (150 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Nowon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_98",
@@ -2571,7 +2663,8 @@
     "enRating": "Google 4.4/5 (460 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Nowon — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_99",
@@ -2598,7 +2691,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Soy Milk Cold Noodles (Kongguksu) in Nowon — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_100",
@@ -2628,7 +2722,8 @@
     "enRating": "Google 4.2/5 (245 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Nowon — around ₩4,000 (Good Price Certified (gov)). Closed: Mon, Tue. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_101",
@@ -2655,7 +2750,8 @@
     "enRating": "Google 4.5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dobong — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_102",
@@ -2684,7 +2780,8 @@
     "enRating": "Google 5/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dobong — around ₩8,000 (Good Price Certified (gov)). Closed: Tue. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_103",
@@ -2711,7 +2808,8 @@
     "enRating": "Google 2.5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cold Broth Noodles (Mul-naengmyeon) in Dobong — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_104",
@@ -2738,7 +2836,8 @@
     "enRating": "Google 3.6/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Dobong — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_105",
@@ -2765,7 +2864,8 @@
     "enRating": "Google 4.8/5 (4 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Dobong — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_106",
@@ -2792,7 +2892,8 @@
     "enRating": "Google 4/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dobong — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_108",
@@ -2819,7 +2920,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cold Noodles (Naengmyeon) in Dobong — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_109",
@@ -2846,7 +2948,8 @@
     "enRating": "Google 4.1/5 (64 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dobong — around ₩7,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_110",
@@ -2873,7 +2976,8 @@
     "enRating": "Google 4.4/5 (277 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dongdaemun — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_111",
@@ -2900,7 +3004,8 @@
     "enRating": "Google 4.3/5 (24 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Dongdaemun — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_112",
@@ -2927,7 +3032,8 @@
     "enRating": "Google 3.6/5 (130 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Dongdaemun — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_113",
@@ -2954,7 +3060,8 @@
     "enRating": "Google 4.1/5 (20 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dongdaemun — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_115",
@@ -2981,7 +3088,8 @@
     "enRating": "Google 4/5 (2 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Cold Noodles (Naengmyeon) in Dongdaemun — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_116",
@@ -3008,7 +3116,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dongdaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_117",
@@ -3037,7 +3146,8 @@
     "enRating": "Google 4.1/5 (961 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Buckwheat Noodles (Makguksu) in Dongdaemun — around ₩10,000 (Centennial Store (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_118",
@@ -3064,7 +3174,8 @@
     "enRating": "Google 4.2/5 (21 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dongdaemun — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_119",
@@ -3093,7 +3204,8 @@
     "enRating": "Google 3.5/5 (4 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dongdaemun — around ₩7,000 (Good Price Certified (gov)). Closed: Tue. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_120",
@@ -3120,7 +3232,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dongdaemun — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_121",
@@ -3147,7 +3260,8 @@
     "enRating": "Google 4.3/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Dongdaemun — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_122",
@@ -3174,7 +3288,8 @@
     "enRating": "Google 4/5 (1692 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Dongdaemun — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_123",
@@ -3201,7 +3316,8 @@
     "enRating": "Google 4.3/5 (150 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Broth Noodles (Mul-naengmyeon) in Dongdaemun — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_124",
@@ -3228,7 +3344,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dongdaemun — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_125",
@@ -3257,7 +3374,8 @@
     "enRating": "Google 4/5 (310 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Dongjak — around ₩6,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_126",
@@ -3284,7 +3402,8 @@
     "enRating": "Google rating not listed",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-torn Dough Soup (Sujebi) in Dongjak — around ₩7,800 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_127",
@@ -3311,7 +3430,8 @@
     "enRating": "Google 4.6/5 (12 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Dongjak — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_128",
@@ -3338,7 +3458,8 @@
     "enRating": "Google 3.5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Buckwheat Noodles (Makguksu) in Dongjak — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_129",
@@ -3365,7 +3486,8 @@
     "enRating": "Google 4.3/5 (256 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Dongjak — around ₩10,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_130",
@@ -3392,7 +3514,8 @@
     "enRating": "Google 4.1/5 (110 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Mapo — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_131",
@@ -3419,7 +3542,8 @@
     "enRating": "Google 3.6/5 (199 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Mapo — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_132",
@@ -3446,7 +3570,8 @@
     "enRating": "Google 4.2/5 (391 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Mapo — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_133",
@@ -3473,7 +3598,8 @@
     "enRating": "Google 4.3/5 (208 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Mapo — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_134",
@@ -3502,7 +3628,8 @@
     "enRating": "Google 4.5/5 (195 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Seodaemun — around ₩8,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_135",
@@ -3531,7 +3658,8 @@
     "enRating": "Google 4.2/5 (67 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Seodaemun — around ₩5,000 (Good Price Certified (gov)). Closed: Wed. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_136",
@@ -3558,7 +3686,8 @@
     "enRating": "Google 4.4/5 (279 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Seodaemun — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_137",
@@ -3585,7 +3714,8 @@
     "enRating": "Google 4/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Seodaemun — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_138",
@@ -3614,7 +3744,8 @@
     "enRating": "Google 4.1/5 (53 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Seodaemun — around ₩5,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_139",
@@ -3643,7 +3774,8 @@
     "enRating": "Google 4.7/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Seodaemun — around ₩7,000 (Good Price Certified (gov)). Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_140",
@@ -3670,7 +3802,8 @@
     "enRating": "Google 4.3/5 (6 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Spicy Mixed Noodles (Bibim-guksu) in Seodaemun — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_141",
@@ -3697,7 +3830,8 @@
     "enRating": "Google 4.3/5 (4 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Seodaemun — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_142",
@@ -3724,7 +3858,8 @@
     "enRating": "Google 4.3/5 (10 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Seocho — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_143",
@@ -3751,7 +3886,8 @@
     "enRating": "Google 4.7/5 (38 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Seocho — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_144",
@@ -3781,7 +3917,8 @@
     "enRating": "Google 5/5 (3 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Seocho — around ₩6,900 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_146",
@@ -3811,7 +3948,8 @@
     "enRating": "Google 4.2/5 (477 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Seocho — around ₩9,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_147",
@@ -3840,7 +3978,8 @@
     "enRating": "Google 4/5 (128 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Seocho — around ₩10,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_149",
@@ -3867,7 +4006,8 @@
     "enRating": "Google 4.4/5 (33 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Seongdong — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_150",
@@ -3896,7 +4036,8 @@
     "enRating": "Google 4.7/5 (36 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Seongdong — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_151",
@@ -3925,7 +4066,8 @@
     "enRating": "Google 4.6/5 (17 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Seongdong — around ₩6,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_152",
@@ -3952,7 +4094,8 @@
     "enRating": "Google 4.1/5 (7 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-torn Dough Soup (Sujebi) in Seongdong — around ₩7,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_153",
@@ -3979,7 +4122,8 @@
     "enRating": "Google 4/5 (26 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Spicy Mixed Noodles (Bibim-guksu) in Seongbuk — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_154",
@@ -4006,7 +4150,8 @@
     "enRating": "Google 4.4/5 (8 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soy Milk Cold Noodles (Kongguksu) in Seongbuk — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_156",
@@ -4033,7 +4178,8 @@
     "enRating": "Google 3.9/5 (581 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pyongyang Cold Noodles in Seongbuk — around ₩12,000 (Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_157",
@@ -4062,7 +4208,8 @@
     "enRating": "Google 4.2/5 (187 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Seongbuk — around ₩6,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_158",
@@ -4089,7 +4236,8 @@
     "enRating": "Google 4.6/5 (48 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Seongbuk — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_159",
@@ -4116,7 +4264,8 @@
     "enRating": "Google 4.5/5 (2 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Songpa — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_160",
@@ -4143,7 +4292,8 @@
     "enRating": "Google 4.3/5 (27 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Wheat Cold Noodles (Milmyeon) in Songpa — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_161",
@@ -4172,7 +4322,8 @@
     "enRating": "Google 4.5/5 (254 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Songpa — around ₩5,000 (Good Price Certified (gov)). Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_162",
@@ -4201,7 +4352,8 @@
     "enRating": "Google 4.3/5 (792 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Songpa — around ₩6,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_163",
@@ -4228,7 +4380,8 @@
     "enRating": "Google 3.5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Buckwheat Noodles (Makguksu) in Songpa — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_164",
@@ -4255,7 +4408,8 @@
     "enRating": "Google 4.3/5 (6 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Broth Noodles (Mul-naengmyeon) in Songpa — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_165",
@@ -4282,7 +4436,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Songpa — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_166",
@@ -4309,7 +4464,8 @@
     "enRating": "Google 4.3/5 (76 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Broth Noodles (Mul-naengmyeon) in Songpa — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_167",
@@ -4336,7 +4492,8 @@
     "enRating": "Google 4/5 (11 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Songpa — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_168",
@@ -4365,7 +4522,8 @@
     "enRating": "Google 3.7/5 (1785 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Broth Noodles (Mul-naengmyeon) in Songpa — around ₩11,000 (Centennial Store (gov)). Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_169",
@@ -4392,7 +4550,8 @@
     "enRating": "Google 4.4/5 (40 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Songpa — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_170",
@@ -4421,7 +4580,8 @@
     "enRating": "Google 4.4/5 (210 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Buckwheat Noodles (Makguksu) in Songpa — around ₩12,000 (Centennial Store (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_171",
@@ -4450,7 +4610,8 @@
     "enRating": "Google 4.3/5 (621 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pyongyang Cold Noodles in Songpa — around ₩11,000 (Centennial Store (gov)). Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_172",
@@ -4477,7 +4638,8 @@
     "enRating": "Google 4/5 (146 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yangcheon — around ₩3,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_173",
@@ -4504,7 +4666,8 @@
     "enRating": "Google 3.9/5 (9 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Korean Noodles (Guksu) in Yangcheon — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_174",
@@ -4531,7 +4694,8 @@
     "enRating": "Google 3.7/5 (10 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yangcheon — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_175",
@@ -4558,7 +4722,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Korean Noodles (Guksu) in Yangcheon — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_176",
@@ -4587,7 +4752,8 @@
     "enRating": "Google 3.8/5 (303 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Yangcheon — around ₩3,000 (Good Price Certified (gov)). Closed: Fri. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_177",
@@ -4614,7 +4780,8 @@
     "enRating": "Google 4.4/5 (129 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yangcheon — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_178",
@@ -4641,7 +4808,8 @@
     "enRating": "Google 4/5 (639 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yeongdeungpo — around ₩8,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_179",
@@ -4671,7 +4839,8 @@
     "enRating": "Google 4.6/5 (7 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Buckwheat Noodles (Makguksu) in Yeongdeungpo — around ₩5,000 (Good Price Certified (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_180",
@@ -4698,7 +4867,8 @@
     "enRating": "Google 4.2/5 (3571 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yeongdeungpo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_181",
@@ -4725,7 +4895,8 @@
     "enRating": "Google 4.5/5 (53 reviews)",
     "enHours": "Open 24 hours (confirm holiday hours)",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yeongdeungpo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_182",
@@ -4752,7 +4923,8 @@
     "enRating": "Google 4.2/5 (15 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yeongdeungpo — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_183",
@@ -4779,7 +4951,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yeongdeungpo — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_184",
@@ -4806,7 +4979,8 @@
     "enRating": "Google rating not listed",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yeongdeungpo — around ₩8,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_185",
@@ -4833,7 +5007,8 @@
     "enRating": "Google 3.9/5 (1041 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hamheung Cold Noodles in Yeongdeungpo — around ₩11,000 (Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_186",
@@ -4862,7 +5037,8 @@
     "enRating": "Google 4.5/5 (30 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yongsan — around ₩9,000 (Good Price Certified (gov)). Closed: Sat. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_187",
@@ -4889,7 +5065,8 @@
     "enRating": "Google 4.2/5 (22 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Cold Broth Noodles (Mul-naengmyeon) in Yongsan — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_188",
@@ -4916,7 +5093,8 @@
     "enRating": "Google 4.9/5 (3552 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yongsan — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_189",
@@ -4945,7 +5123,8 @@
     "enRating": "Google 4.6/5 (99 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yongsan — around ₩6,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_190",
@@ -4972,7 +5151,8 @@
     "enRating": "Google 4.5/5 (2 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Spicy Mixed Noodles (Bibim-guksu) in Yongsan — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_191",
@@ -5001,7 +5181,8 @@
     "enRating": "Google 4.3/5 (86 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Yongsan — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_192",
@@ -5030,7 +5211,8 @@
     "enRating": "Google 4.1/5 (82 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-torn Dough Soup (Sujebi) in Yongsan — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_193",
@@ -5059,7 +5241,8 @@
     "enRating": "Google 4.4/5 (29 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Yongsan — around ₩9,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_194",
@@ -5086,7 +5269,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Udon Noodles in Eunpyeong — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_195",
@@ -5116,7 +5300,8 @@
     "enRating": "Google 4.1/5 (127 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Eunpyeong — around ₩12,000 (Centennial Store (gov)). Closed: Sat, Sun. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_196",
@@ -5143,7 +5328,8 @@
     "enRating": "Google 4.3/5 (68 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Eunpyeong — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_197",
@@ -5170,7 +5356,8 @@
     "enRating": "Google 4.2/5 (190 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Eunpyeong — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_198",
@@ -5197,7 +5384,8 @@
     "enRating": "Google 3.8/5 (777 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Pyongyang Cold Noodles in Eunpyeong — around ₩12,000 (Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_199",
@@ -5226,7 +5414,8 @@
     "enRating": "Google 4.2/5 (172 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Broth Noodles (Mul-naengmyeon) in Eunpyeong — around ₩7,000 (Good Price Certified (gov)). Closed: Tue. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_200",
@@ -5253,7 +5442,8 @@
     "enRating": "Google 4/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Korean Noodles (Guksu) in Eunpyeong — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_201",
@@ -5280,7 +5470,8 @@
     "enRating": "Google 4/5 (39 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Eunpyeong — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_202",
@@ -5309,7 +5500,8 @@
     "enRating": "Google 4.6/5 (118 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Eunpyeong — around ₩10,900 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_203",
@@ -5338,7 +5530,8 @@
     "enRating": "Google 4.6/5 (174 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Eunpyeong — around ₩5,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_204",
@@ -5367,7 +5560,8 @@
     "enRating": "Google 4.1/5 (108 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Jongno — around ₩5,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_205",
@@ -5394,7 +5588,8 @@
     "enRating": "Google 3.8/5 (520 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Jongno — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_206",
@@ -5421,7 +5616,8 @@
     "enRating": "Google 5/5 (4 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Udon Noodles in Jongno — around ₩7,300 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_207",
@@ -5450,7 +5646,8 @@
     "enRating": "Google 4.3/5 (10 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Jongno — around ₩7,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_208",
@@ -5477,7 +5674,8 @@
     "enRating": "Google 3.3/5 (3 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Jongno — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_209",
@@ -5504,7 +5702,8 @@
     "enRating": "Google 4.4/5 (5 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Jongno — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_210",
@@ -5531,7 +5730,8 @@
     "enRating": "Google 4.2/5 (1416 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Jongno — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_211",
@@ -5558,7 +5758,8 @@
     "enRating": "Google 4.2/5 (101 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Buckwheat Noodles (Makguksu) in Jongno — around ₩9,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_212",
@@ -5585,7 +5786,8 @@
     "enRating": "Google 3.8/5 (6 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-torn Dough Soup (Sujebi) in Jung — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_213",
@@ -5614,7 +5816,8 @@
     "enRating": "Google 4.3/5 (981 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Udon Noodles in Jung — around ₩5,500 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_214",
@@ -5641,7 +5844,8 @@
     "enRating": "Google 3.9/5 (201 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hamheung Cold Noodles in Jung — around ₩11,000 (Centennial Store (gov)). Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_215",
@@ -5668,7 +5872,8 @@
     "enRating": "Google 4.4/5 (136 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-torn Dough Soup (Sujebi) in Jung — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_216",
@@ -5695,7 +5900,8 @@
     "enRating": "Google 4.3/5 (188 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Jung — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_217",
@@ -5724,7 +5930,8 @@
     "enRating": "Google 4.2/5 (3581 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Soy Milk Cold Noodles (Kongguksu) in Jung — around ₩15,000 (Centennial Store (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Centennial Store (gov) · Verified open"
+    "enStatus": "Centennial Store (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_218",
@@ -5751,7 +5958,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "Hours not listed — check Google Maps",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Jungnang — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_219",
@@ -5778,7 +5986,8 @@
     "enRating": "Google 4.6/5 (20 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Korean Noodles (Guksu) in Jungnang — around ₩4,500 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_220",
@@ -5807,7 +6016,8 @@
     "enRating": "Google 5/5 (1 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Cold Noodles (Naengmyeon) in Jungnang — around ₩7,000 (Good Price Certified (gov)). Closed: Sun. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_221",
@@ -5834,7 +6044,8 @@
     "enRating": "Google 4.3/5 (165 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Hand-cut Noodles (Kalguksu) in Jungnang — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gs_222",
@@ -5863,7 +6074,8 @@
     "enRating": "Google 4.2/5 (12 reviews)",
     "enHours": "See Google Maps for exact daily hours",
     "enSummary": "Warm Anchovy Noodles (Janchi-guksu) in Jungnang — around ₩5,000 (Good Price Certified (gov)). Closed: Mon. Verified open on Google Maps.",
-    "enStatus": "Good Price Certified (gov) · Verified open"
+    "enStatus": "Good Price Certified (gov) · Verified open",
+    "city": "서울"
   },
   {
     "id": "gy_gs_0",
@@ -5895,7 +6107,8 @@
     "enRating": "Google 4.3/5",
     "enHours": "월요일: 오전 11:00 ~ 오후 9:30 · 화요일: 오전 11:00 ~ 오후 9:30 …",
     "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_gs_1",
@@ -5927,7 +6140,8 @@
     "enRating": "Google 4.6/5",
     "enHours": "월요일: 오전 11:00 ~ 오후 9:30 · 화요일: 오전 11:00 ~ 오후 9:30 …",
     "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩6,900 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_gs_2",
@@ -5959,7 +6173,8 @@
     "enRating": "Google 4.3/5",
     "enHours": "월요일: 오전 11:00 ~ 오후 9:00 · 화요일: 오전 11:00 ~ 오후 9:00 …",
     "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩5,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_gs_3",
@@ -5991,7 +6206,8 @@
     "enRating": "Google 4.8/5",
     "enHours": "월요일: 오전 11:00 ~ 오후 7:30 · 화요일: 오전 11:00 ~ 오후 7:30 …",
     "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_gs_4",
@@ -6023,7 +6239,8 @@
     "enRating": "Google 4.6/5",
     "enHours": "월요일: 오전 11:00 ~ 오후 8:00 · 화요일: 오전 11:00 ~ 오후 8:00 …",
     "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_gs_5",
@@ -6055,7 +6272,8 @@
     "enRating": "Google 4.2/5",
     "enHours": "월요일: 오전 10:00 ~ 오후 8:00 · 화요일: 오전 10:00 ~ 오후 8:00 …",
     "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_gs_6",
@@ -6087,7 +6305,8 @@
     "enRating": "Google 4.7/5",
     "enHours": "월요일: 오전 11:30 ~ 오후 7:30 · 화요일: 오전 11:30 ~ 오후 7:30 …",
     "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩7,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_gs_7",
@@ -6119,7 +6338,8 @@
     "enRating": "Google 4/5",
     "enHours": "월요일: 오전 11:00 ~ 오후 10:00 · 화요일: 오전 11:00 ~ 오후 10:00 …",
     "enSummary": "모범음식점 in Goyang/Ilsan (고양·일산) · approx. ₩10,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_gs_8",
@@ -6151,7 +6371,8 @@
     "enRating": "Google 4.5/5",
     "enHours": "월요일: 오전 10:30 ~ 오후 8:00 · 화요일: 오전 10:30 ~ 오후 8:00 …",
     "enSummary": "착한가격 in Goyang/Ilsan (고양·일산) · approx. ₩6,000 · Verified operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_0",
@@ -6183,7 +6404,8 @@
     "enRating": "Google 4.8/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_1",
@@ -6215,7 +6437,8 @@
     "enRating": "Google 4.8/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_2",
@@ -6247,7 +6470,8 @@
     "enRating": "Google 4.8/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_3",
@@ -6279,7 +6503,8 @@
     "enRating": "Google 5/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_4",
@@ -6311,7 +6536,8 @@
     "enRating": "Google 4.5/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_5",
@@ -6343,7 +6569,8 @@
     "enRating": "Google 4/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩16,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_6",
@@ -6375,7 +6602,8 @@
     "enRating": "Google 4.4/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_7",
@@ -6407,7 +6635,8 @@
     "enRating": "Google 4.1/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_8",
@@ -6439,7 +6668,8 @@
     "enRating": "Google 4.2/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_9",
@@ -6471,7 +6701,8 @@
     "enRating": "Google 4.8/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_10",
@@ -6503,7 +6734,8 @@
     "enRating": "Google 4.3/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_11",
@@ -6535,7 +6767,8 @@
     "enRating": "Google 4.3/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_12",
@@ -6567,7 +6800,8 @@
     "enRating": "Google 3.8/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
   },
   {
     "id": "gy_loc_gs_13",
@@ -6599,6 +6833,2415 @@
     "enRating": "Google 4.1/5",
     "enHours": "Check hours before visiting",
     "enSummary": "Popular local spot in Goyang/Ilsan (고양·일산) · est. ₩9,000 (verify in-store) · Operational on Google Maps.",
-    "enStatus": "Operational"
+    "enStatus": "Operational",
+    "city": "고양·일산"
+  },
+  {
+    "id": "gsr_광주_0",
+    "city": "광주",
+    "gu": "동구",
+    "name": "대접",
+    "sub": "국수 · 광주광역시 동구 서석로85번길 8-7",
+    "price": 4500,
+    "priceText": "국수 4,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,500원.",
+    "rating": "구글 4.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 4,500원",
+    "tel": "+82 62-651-9998",
+    "mapUrl": "https://maps.google.com/?cid=15509280594677388757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Gwangju — around ₩4,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_1",
+    "city": "광주",
+    "gu": "북구",
+    "name": "모퉁이집",
+    "sub": "국수 · 광주광역시 북구 호동로 28-1",
+    "price": 4500,
+    "priceText": "국수 4,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,500원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 8:00; 화요일: 오전 10:00 ~ 오후 8:00 …",
+    "menu": "국수 4,500원",
+    "tel": "+82 70-4038-2714",
+    "mapUrl": "https://maps.google.com/?cid=12251212720512233122&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Gwangju — around ₩4,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_2",
+    "city": "광주",
+    "gu": "광산구",
+    "name": "금동참숯화로구이",
+    "sub": "국수 · 광주광역시 광산구 첨단중앙로152번길 17-13 1 층",
+    "price": 5000,
+    "priceText": "국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 5,000원.",
+    "rating": "구글 4.8/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 5,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=6394031799554416306&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Gwangju — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_3",
+    "city": "광주",
+    "gu": "동구",
+    "name": "이가진우동",
+    "sub": "우동 · 광주광역시",
+    "price": 5500,
+    "priceText": "우동 5,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 우동 5,500원.",
+    "rating": "구글 3.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "우동 5,500원",
+    "tel": "+82 62-233-3488",
+    "mapUrl": "https://maps.google.com/?cid=17039737031238982021&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "우동",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "우동 in Gwangju — around ₩5,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_4",
+    "city": "광주",
+    "gu": "광산구",
+    "name": "서울장수국수",
+    "sub": "국수 · 광주광역시 광산구 송정로8번길 41",
+    "price": 6000,
+    "priceText": "국수 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 6,000원.",
+    "rating": "구글 4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "국수 6,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=8376779960954335831&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Gwangju — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_5",
+    "city": "광주",
+    "gu": "동구",
+    "name": "담양국수",
+    "sub": "국수 · 광주광역시 동구 운림동 985",
+    "price": 6000,
+    "priceText": "국수 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 6,000원.",
+    "rating": "구글 3.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 8:00; 화요일: 오전 8:00 ~ 오후 8:00 …",
+    "menu": "국수 6,000원",
+    "tel": "+82 62-226-1178",
+    "mapUrl": "https://maps.google.com/?cid=6910205628200483960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Gwangju — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_6",
+    "city": "광주",
+    "gu": "동구",
+    "name": "박순자녹두집",
+    "sub": "수제비 · 광주광역시 동구 구성로204번길 26",
+    "price": 6000,
+    "priceText": "수제비 6,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 수제비 6,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 휴무일; 화요일: 오전 11:30 ~ 오후 9:00 …",
+    "menu": "수제비 6,000원",
+    "tel": "+82 62-223-8694",
+    "mapUrl": "https://maps.google.com/?cid=8410775278841103396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "수제비",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "수제비 in Gwangju — around ₩6,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_7",
+    "city": "광주",
+    "gu": "광산구",
+    "name": "깨비분식",
+    "sub": "칼국수 · 광주광역시",
+    "price": 6500,
+    "priceText": "칼국수 6,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 6,500원.",
+    "rating": "구글 4.1/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 7:30; 화요일: 오전 11:00 ~ 오후 7:30 …",
+    "menu": "칼국수 6,500원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=11813389922741857635&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Gwangju — around ₩6,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_8",
+    "city": "광주",
+    "gu": "광산구",
+    "name": "유건모밀",
+    "sub": "국수 · 광주광역시 광산구 송정동 841-3",
+    "price": 7000,
+    "priceText": "국수 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 7,000원.",
+    "rating": "구글 4.1/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30; 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "국수 7,000원",
+    "tel": "+82 62-945-1651",
+    "mapUrl": "https://maps.google.com/?cid=16857163792103077946&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Gwangju — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_9",
+    "city": "광주",
+    "gu": "북구",
+    "name": "전대맛칼국수",
+    "sub": "칼국수 · 광주광역시 북구 용봉동 1257-9번지",
+    "price": 7000,
+    "priceText": "칼국수 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 7,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "칼국수 7,000원",
+    "tel": "+82 62-523-2445",
+    "mapUrl": "https://maps.google.com/?cid=8771697875266007387&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Gwangju — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_10",
+    "city": "광주",
+    "gu": "광산구",
+    "name": "명동보쌈국수",
+    "sub": "국수 · 광주광역시 광산구 월계동 891-6",
+    "price": 8000,
+    "priceText": "국수 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 8,000원.",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:20 ~ 오후 10:00; 화요일: 오전 11:20 ~ 오후 10:00 …",
+    "menu": "국수 8,000원",
+    "tel": "+82 62-971-0994",
+    "mapUrl": "https://maps.google.com/?cid=8255335634534253030&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Gwangju — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_광주_11",
+    "city": "광주",
+    "gu": "광산구",
+    "name": "엄남포식당",
+    "sub": "냉면 · 광주광역시 광산구 어등대로665번길 7",
+    "price": 8000,
+    "priceText": "냉면 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 냉면 8,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "냉면 8,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=8648262824115030732&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "냉면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "냉면 in Gwangju — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_12",
+    "city": "대구",
+    "gu": "달성군",
+    "name": "김태희손국수식당",
+    "sub": "칼국수 · 대구광역시 달성군 옥포읍 김흥리 418-2",
+    "price": 8000,
+    "priceText": "칼국수 8,000원",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 칼국수 8,000원.",
+    "rating": "구글 3.8/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:00; 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "칼국수 8,000원",
+    "tel": "+82 53-616-0765",
+    "mapUrl": "https://maps.google.com/?cid=12264097066446200118&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.8/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Daegu — around ₩8,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_13",
+    "city": "대구",
+    "gu": "달성군",
+    "name": "동곡원조할매손칼국수식당",
+    "sub": "칼국수 · 대구광역시 달성군 하빈면 달구벌대로55길 97-5",
+    "price": 10000,
+    "priceText": "칼국수 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 칼국수 10,000원 (추정).",
+    "rating": "구글 3.6/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 8:30; 화요일: 오전 10:30 ~ 오후 8:30 …",
+    "menu": "칼국수 10,000원 (추정)",
+    "tel": "+82 53-582-0278",
+    "mapUrl": "https://maps.google.com/?cid=7254598942651302947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.6/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Daegu — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_14",
+    "city": "대구",
+    "gu": "동구",
+    "name": "고향집칼국수.재바우",
+    "sub": "칼국수 · 대구광역시 동구 송라로 93",
+    "price": 10000,
+    "priceText": "칼국수 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 칼국수 10,000원 (추정).",
+    "rating": "구글 3.9/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "칼국수 10,000원 (추정)",
+    "tel": "+82 53-751-6850",
+    "mapUrl": "https://maps.google.com/?cid=13684383547842200915&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Daegu — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_15",
+    "city": "대구",
+    "gu": "수성구",
+    "name": "본전식당",
+    "sub": "칼국수 · 대구광역시 수성구 수성로76길 38",
+    "price": 10000,
+    "priceText": "칼국수 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 칼국수 10,000원 (추정).",
+    "rating": "구글 4.1/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:30 ~ 오후 9:30; 화요일: 오전 11:30 ~ 오후 9:30 …",
+    "menu": "칼국수 10,000원 (추정)",
+    "tel": "+82 53-742-9358",
+    "mapUrl": "https://maps.google.com/?cid=17259498651833305701&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Daegu — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_16",
+    "city": "대구",
+    "gu": "수성구",
+    "name": "참깨국수",
+    "sub": "콩국수 · 대구광역시",
+    "price": 10000,
+    "priceText": "콩국수 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 콩국수 10,000원 (추정).",
+    "rating": "구글 4.3/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:00; 화요일: 오전 11:00 ~ 오후 8:00 …",
+    "menu": "콩국수 10,000원 (추정)",
+    "tel": "+82 53-756-1511",
+    "mapUrl": "https://maps.google.com/?cid=3061035666021703746&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "콩국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "콩국수 in Daegu — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_17",
+    "city": "대구",
+    "gu": "남구",
+    "name": "청도할머니김밥",
+    "sub": "국수 · 대구광역시 봉덕동 617-15번지 남구 대구광역시",
+    "price": 1300,
+    "priceText": "국수 1,300원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 1,300원.",
+    "rating": "구글 3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 1,300원",
+    "tel": "+82 53-202-4001",
+    "mapUrl": "https://maps.google.com/?cid=5281177340102028242&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daegu — around ₩1,300 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_18",
+    "city": "대구",
+    "gu": "중구",
+    "name": "옛날국수",
+    "sub": "국수 · 대구광역시 중구 중앙대로 439-1 1층",
+    "price": 2000,
+    "priceText": "국수 2,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 2,000원.",
+    "rating": "구글 4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "국수 2,000원",
+    "tel": "+82 53-256-1221",
+    "mapUrl": "https://maps.google.com/?cid=8708138202608407816&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daegu — around ₩2,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_19",
+    "city": "대구",
+    "gu": "달성군",
+    "name": "유가국수",
+    "sub": "국수 · 대구광역시 달성군 유가읍 유곡리 793-1",
+    "price": 2500,
+    "priceText": "국수 2,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 2,500원.",
+    "rating": "구글 4.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 7:30; 화요일: 오전 11:00 ~ 오후 7:30 …",
+    "menu": "국수 2,500원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=11731671950827384590&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daegu — around ₩2,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_20",
+    "city": "대구",
+    "gu": "군위군",
+    "name": "후루룩냠냠",
+    "sub": "국수 · 대구광역시 군위읍 서부리 125-3",
+    "price": 4000,
+    "priceText": "국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,000원.",
+    "rating": "구글 3.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 8:00; 화요일: 오전 10:00 ~ 오후 8:00 …",
+    "menu": "국수 4,000원",
+    "tel": "+82 54-382-4541",
+    "mapUrl": "https://maps.google.com/?cid=10325521985102998889&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daegu — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_21",
+    "city": "대구",
+    "gu": "달서구",
+    "name": "대복갈비",
+    "sub": "국수 · 대구광역시 달서구 이곡동 번지 1층 1250-17",
+    "price": 4000,
+    "priceText": "국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 4,000원",
+    "tel": "+82 53-586-2260",
+    "mapUrl": "https://maps.google.com/?cid=11872873483214321727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daegu — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_22",
+    "city": "대구",
+    "gu": "달서구",
+    "name": "삼천식당",
+    "sub": "칼국수 · 대구광역시 달서구 신당로 23",
+    "price": 4000,
+    "priceText": "칼국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 4,000원.",
+    "rating": "구글 4.6/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "칼국수 4,000원",
+    "tel": "+82 53-585-2789",
+    "mapUrl": "https://maps.google.com/?cid=16905068631683542931&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Daegu — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_23",
+    "city": "대구",
+    "gu": "동구",
+    "name": "동림식당",
+    "sub": "칼국수 · 대구광역시 동구 파계로116길 49",
+    "price": 4000,
+    "priceText": "칼국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 4,000원.",
+    "rating": "구글 3.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 10:00; 화요일: 오전 9:00 ~ 오후 10:00 …",
+    "menu": "칼국수 4,000원",
+    "tel": "+82 53-982-2860",
+    "mapUrl": "https://maps.google.com/?cid=16266888658071348051&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Daegu — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_24",
+    "city": "대구",
+    "gu": "동구",
+    "name": "장터먹방",
+    "sub": "국수 · 대구광역시 동구 아양로9길 10",
+    "price": 4000,
+    "priceText": "국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,000원.",
+    "rating": "구글 4.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:00; 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "국수 4,000원",
+    "tel": "+82 53-943-3454",
+    "mapUrl": "https://maps.google.com/?cid=17929205304170094846&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daegu — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_25",
+    "city": "대구",
+    "gu": "서구",
+    "name": "백운면",
+    "sub": "국수 · 대구광역시 서구 평리동 1214 23번지",
+    "price": 4000,
+    "priceText": "국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,000원.",
+    "rating": "구글 4.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 4,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=8571855260209794427&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daegu — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_26",
+    "city": "대구",
+    "gu": "서구",
+    "name": "소풍김밥",
+    "sub": "국수 · 대구광역시 서구 평리동 1335 17번지",
+    "price": 4000,
+    "priceText": "국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 4,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=15878975229259383193&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daegu — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대구_27",
+    "city": "대구",
+    "gu": "서구",
+    "name": "초원식당",
+    "sub": "칼국수 · 대구광역시",
+    "price": 4000,
+    "priceText": "칼국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 4,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30; 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "칼국수 4,000원",
+    "tel": "+82 53-521-3780",
+    "mapUrl": "https://maps.google.com/?cid=4351528600044641495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Daegu — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_28",
+    "city": "대전",
+    "gu": "서구",
+    "name": "동원손칼국수",
+    "sub": "칼국수 · 대전광역시 서구 청사서로54번길 11",
+    "price": 10000,
+    "priceText": "칼국수 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 칼국수 10,000원 (추정).",
+    "rating": "구글 3.9/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "칼국수 10,000원 (추정)",
+    "tel": "+82 42-484-9075",
+    "mapUrl": "https://maps.google.com/?cid=17867872803224918747&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Daejeon — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_29",
+    "city": "대전",
+    "gu": "서구",
+    "name": "사리원면옥",
+    "sub": "냉면 · 대전광역시 서구 둔산로31번길 77 2층",
+    "price": 10000,
+    "priceText": "냉면 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 냉면 10,000원 (추정).",
+    "rating": "구글 4/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "냉면 10,000원 (추정)",
+    "tel": "+82 42-487-4209",
+    "mapUrl": "https://maps.google.com/?cid=5012355389338787026&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "냉면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "냉면 in Daejeon — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_30",
+    "city": "대전",
+    "gu": "유성구",
+    "name": "숯골원냉면",
+    "sub": "냉면 · 대전광역시 유성구 신성로84번길 18",
+    "price": 10000,
+    "priceText": "냉면 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 냉면 10,000원 (추정).",
+    "rating": "구글 4/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:00; 화요일: 오전 11:00 ~ 오후 8:00 …",
+    "menu": "냉면 10,000원 (추정)",
+    "tel": "+82 42-861-3287",
+    "mapUrl": "https://maps.google.com/?cid=14717642335877064728&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "냉면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "냉면 in Daejeon — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_31",
+    "city": "대전",
+    "gu": "중구",
+    "name": "대들보함흥면옥",
+    "sub": "냉면 · 대전광역시 중구 유천1동 311-13",
+    "price": 10000,
+    "priceText": "냉면 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 냉면 10,000원 (추정).",
+    "rating": "구글 3.7/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30; 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "냉면 10,000원 (추정)",
+    "tel": "+82 42-522-5900",
+    "mapUrl": "https://maps.google.com/?cid=3110981356365386862&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "냉면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "냉면 in Daejeon — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_32",
+    "city": "대전",
+    "gu": "중구",
+    "name": "주식회사 사리원푸드",
+    "sub": "냉면 · 대전광역시 중구 중교로 62",
+    "price": 10000,
+    "priceText": "냉면 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 냉면 10,000원 (추정).",
+    "rating": "구글 3.5/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30; 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "냉면 10,000원 (추정)",
+    "tel": "+82 42-256-6506",
+    "mapUrl": "https://maps.google.com/?cid=13641402528286795865&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "냉면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "냉면 in Daejeon — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_33",
+    "city": "대전",
+    "gu": "중구",
+    "name": "행복한끼",
+    "sub": "국수 · 대전광역시 서구 둔산로206번길 23",
+    "price": 3000,
+    "priceText": "국수 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 3,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 11:00; 화요일: 오전 11:00 ~ 오후 11:00 …",
+    "menu": "국수 3,000원",
+    "tel": "+82 42-484-2080",
+    "mapUrl": "https://maps.google.com/?cid=13122993391437228479&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daejeon — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_34",
+    "city": "대전",
+    "gu": "서구",
+    "name": "참맛있는칼국수",
+    "sub": "칼국수 · 대전광역시 서구 월평동 229 2 층",
+    "price": 4000,
+    "priceText": "칼국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 4,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30; 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "칼국수 4,000원",
+    "tel": "+82 42-483-9259",
+    "mapUrl": "https://maps.google.com/?cid=10190173150200028088&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Daejeon — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_35",
+    "city": "대전",
+    "gu": "중구",
+    "name": "제일식당",
+    "sub": "국수 · 대전광역시 중구 선화로 118",
+    "price": 4000,
+    "priceText": "국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "국수 4,000원",
+    "tel": "+82 42-222-0976",
+    "mapUrl": "https://maps.google.com/?cid=12771481321033151940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daejeon — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_36",
+    "city": "대전",
+    "gu": "동구",
+    "name": "제일짜장",
+    "sub": "국수 · 대전광역시 동구 옥천로176번길 15-17 1층",
+    "price": 4500,
+    "priceText": "국수 4,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,500원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 4,500원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=12409506736222377054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daejeon — around ₩4,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_37",
+    "city": "대전",
+    "gu": "동구",
+    "name": "별이네 분식",
+    "sub": "국수 · 대전광역시 동구 가양동 146-35",
+    "price": 5000,
+    "priceText": "국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 5,000원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 5,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=6094487685921303038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daejeon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_38",
+    "city": "대전",
+    "gu": "동구",
+    "name": "제일국수",
+    "sub": "국수 · 대전광역시 동구 계족로 398",
+    "price": 5000,
+    "priceText": "국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 5,000원.",
+    "rating": "구글 4.6/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 8:30; 화요일: 오전 10:30 ~ 오후 8:30 …",
+    "menu": "국수 5,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=13686776265532314683&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.6/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Daejeon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_39",
+    "city": "대전",
+    "gu": "동구",
+    "name": "중국집",
+    "sub": "콩국수 · 대전광역시 동구 중앙로203번길 78",
+    "price": 5000,
+    "priceText": "콩국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 콩국수 5,000원.",
+    "rating": "구글 3.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:30 ~ 오후 9:00; 화요일: 오전 11:30 ~ 오후 9:00 …",
+    "menu": "콩국수 5,000원",
+    "tel": "+82 42-222-2407",
+    "mapUrl": "https://maps.google.com/?cid=1001092659805138639&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "콩국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "콩국수 in Daejeon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_40",
+    "city": "대전",
+    "gu": "서구",
+    "name": "강연주 수제비",
+    "sub": "수제비 · 대전광역시 서구 변동로 35",
+    "price": 5000,
+    "priceText": "수제비 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 수제비 5,000원.",
+    "rating": "구글 1/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "수제비 5,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=17426689616457541384&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "수제비",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "수제비 in Daejeon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_대전_41",
+    "city": "대전",
+    "gu": "서구",
+    "name": "미정손칼국수만두",
+    "sub": "칼국수 · 대전광역시 서구 구봉로131번길 38 1층",
+    "price": 5000,
+    "priceText": "칼국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 5,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:30 ~ 오후 8:00; 화요일: 오전 11:30 ~ 오후 8:00 …",
+    "menu": "칼국수 5,000원",
+    "tel": "+82 42-542-6679",
+    "mapUrl": "https://maps.google.com/?cid=2807866946307958748&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Daejeon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_42",
+    "city": "부산",
+    "gu": "남구",
+    "name": "안강식당",
+    "sub": "밀면 · 부산광역시 남구 용호제3동 378-18",
+    "price": 8000,
+    "priceText": "밀면 8,000원",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 밀면 8,000원.",
+    "rating": "구글 4.5/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오후 5:00~9:00; 화요일: 오전 11:30 ~ 오후 9:30 …",
+    "menu": "밀면 8,000원",
+    "tel": "+82 51-622-4353",
+    "mapUrl": "https://maps.google.com/?cid=2760807251299415965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "밀면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "밀면 in Busan — around ₩8,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_43",
+    "city": "부산",
+    "gu": "남구",
+    "name": "약콩밀면",
+    "sub": "밀면 · 부산광역시 남구 동명로145번길 80 1층",
+    "price": 8000,
+    "priceText": "밀면 8,000원",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 밀면 8,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 휴무일; 화요일: 오전 11:00 ~ 오후 3:30 …",
+    "menu": "밀면 8,000원",
+    "tel": "+82 50-71405-1231",
+    "mapUrl": "https://maps.google.com/?cid=7739496473824101119&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "밀면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "밀면 in Busan — around ₩8,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_44",
+    "city": "부산",
+    "gu": "금정구",
+    "name": "일송면옥",
+    "sub": "밀면 · 부산광역시 금정구 부곡2동 273-25",
+    "price": 10000,
+    "priceText": "밀면 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 밀면 10,000원 (추정).",
+    "rating": "구글 4.1/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "밀면 10,000원 (추정)",
+    "tel": "+82 51-514-3381",
+    "mapUrl": "https://maps.google.com/?cid=5481256633577964526&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "밀면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "밀면 in Busan — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_45",
+    "city": "부산",
+    "gu": "남구",
+    "name": "내호냉면",
+    "sub": "밀면 · 부산광역시 남구 우암번영로26번길 17",
+    "price": 10000,
+    "priceText": "밀면 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 밀면 10,000원 (추정).",
+    "rating": "구글 3.9/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 6:30; 화요일: 오전 10:30 ~ 오후 6:30 …",
+    "menu": "밀면 10,000원 (추정)",
+    "tel": "+82 51-646-6195",
+    "mapUrl": "https://maps.google.com/?cid=939723169208803606&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "밀면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "밀면 in Busan — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_46",
+    "city": "부산",
+    "gu": "남구",
+    "name": "다다우동",
+    "sub": "우동 · 부산광역시 남구 대연동 1739-20",
+    "price": 10000,
+    "priceText": "우동 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 우동 10,000원 (추정).",
+    "rating": "구글 4/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "우동 10,000원 (추정)",
+    "tel": "+82 51-645-7733",
+    "mapUrl": "https://maps.google.com/?cid=2811949146574314532&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "우동",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "우동 in Busan — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_47",
+    "city": "부산",
+    "gu": "연제구",
+    "name": "차애전할매칼국수",
+    "sub": "칼국수 · 부산광역시 연제구 과정로191번가길 70",
+    "price": 10000,
+    "priceText": "칼국수 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 칼국수 10,000원 (추정).",
+    "rating": "구글 4.1/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 3:30; 화요일: 오전 9:00 ~ 오후 3:30 …",
+    "menu": "칼국수 10,000원 (추정)",
+    "tel": "+82 51-751-9639",
+    "mapUrl": "https://maps.google.com/?cid=5355813042753884258&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Busan — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_48",
+    "city": "부산",
+    "gu": "강서구",
+    "name": "밥이보약이야",
+    "sub": "국수 · 부산광역시 강서구 신호산단5로 44-12",
+    "price": 2500,
+    "priceText": "국수 2,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 2,500원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:00; 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "국수 2,500원",
+    "tel": "+82 51-832-1255",
+    "mapUrl": "https://maps.google.com/?cid=16874560732823518208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Busan — around ₩2,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_49",
+    "city": "부산",
+    "gu": "부산진구",
+    "name": "여니네",
+    "sub": "국수 · 부산광역시 부산진구 개금제3동 356-11",
+    "price": 3000,
+    "priceText": "국수 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 3,000원.",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 3,000원",
+    "tel": "+82 51-897-1232",
+    "mapUrl": "https://maps.google.com/?cid=15943489918613721548&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Busan — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_50",
+    "city": "부산",
+    "gu": "사상구",
+    "name": "오늘김밥",
+    "sub": "우동 · 부산광역시 사상구 사상로 310",
+    "price": 3000,
+    "priceText": "우동 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 우동 3,000원.",
+    "rating": "구글 3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "우동 3,000원",
+    "tel": "+82 10-2823-2212",
+    "mapUrl": "https://maps.google.com/?cid=8874839802557688131&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "우동",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "우동 in Busan — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_51",
+    "city": "부산",
+    "gu": "영도구",
+    "name": "그린쿡",
+    "sub": "국수 · 부산광역시 영도구 동삼동 510 20번지 1층",
+    "price": 3000,
+    "priceText": "국수 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 3,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 3,000원",
+    "tel": "+82 51-405-2600",
+    "mapUrl": "https://maps.google.com/?cid=15715362653488950940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Busan — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_52",
+    "city": "부산",
+    "gu": "영도구",
+    "name": "한마음이모집",
+    "sub": "국수 · 부산광역시 영도구 동삼동 오션로 58 2층",
+    "price": 3000,
+    "priceText": "국수 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 3,000원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "국수 3,000원",
+    "tel": "+82 51-404-5173",
+    "mapUrl": "https://maps.google.com/?cid=2520472794399775713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Busan — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_53",
+    "city": "부산",
+    "gu": "해운대구",
+    "name": "다다생모밀",
+    "sub": "막국수 · 부산광역시 해운대구 재반로225번길 5 301호",
+    "price": 3000,
+    "priceText": "막국수 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 막국수 3,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 8:00; 화요일: 휴무일 …",
+    "menu": "막국수 3,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=10757759221122170835&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "막국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "막국수 in Busan — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_54",
+    "city": "부산",
+    "gu": "해운대구",
+    "name": "아톰국수",
+    "sub": "국수 · 부산광역시 해운대구 APEC로 17 센텀리더스마크 1층 104호",
+    "price": 3000,
+    "priceText": "국수 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 3,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:00; 화요일: 오전 11:00 ~ 오후 8:00 …",
+    "menu": "국수 3,000원",
+    "tel": "+82 51-745-8848",
+    "mapUrl": "https://maps.google.com/?cid=10499432144263963580&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Busan — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_55",
+    "city": "부산",
+    "gu": "해운대구",
+    "name": "김밥천국",
+    "sub": "우동 · 부산광역시 해운대구 좌동 1407-4",
+    "price": 3300,
+    "priceText": "우동 3,300원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 우동 3,300원.",
+    "rating": "구글 3.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 24시간 영업; 화요일: 24시간 영업 …",
+    "menu": "우동 3,300원",
+    "tel": "+82 51-702-6661",
+    "mapUrl": "https://maps.google.com/?cid=4895673005400176460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "우동",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "우동 in Busan — around ₩3,300 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_56",
+    "city": "부산",
+    "gu": "동래구",
+    "name": "코끼리분식",
+    "sub": "칼국수 · 부산광역시 동래구 안락동 번지 1층 599-32",
+    "price": 3500,
+    "priceText": "칼국수 3,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 3,500원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 7:30; 화요일: 오전 11:00 ~ 오후 7:30 …",
+    "menu": "칼국수 3,500원",
+    "tel": "+82 51-525-8575",
+    "mapUrl": "https://maps.google.com/?cid=2419368614651914337&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Busan — around ₩3,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_57",
+    "city": "부산",
+    "gu": "부산진구",
+    "name": "도연정",
+    "sub": "칼국수 · 부산광역시 부산진구 새싹로 16",
+    "price": 3500,
+    "priceText": "칼국수 3,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 3,500원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 8:00 ~ 오후 8:00; 화요일: 오전 8:00 ~ 오후 8:00 …",
+    "menu": "칼국수 3,500원",
+    "tel": "+82 51-805-0071",
+    "mapUrl": "https://maps.google.com/?cid=2658141304657856537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Busan — around ₩3,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_58",
+    "city": "부산",
+    "gu": "해운대구",
+    "name": "인화칼국수",
+    "sub": "칼국수 · 부산광역시 해운대구 윗반송로31번길 71",
+    "price": 3500,
+    "priceText": "칼국수 3,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 3,500원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 8:00; 화요일: 오전 10:30 ~ 오후 8:00 …",
+    "menu": "칼국수 3,500원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=11975374876466811423&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Busan — around ₩3,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_59",
+    "city": "부산",
+    "gu": "금정구",
+    "name": "365후루룩촌국수",
+    "sub": "국수 · 부산광역시 금정구 중앙대로1719번길 62 1 층",
+    "price": 4000,
+    "priceText": "국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,000원.",
+    "rating": "구글 4.4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 4,000원",
+    "tel": "+82 51-934-0110",
+    "mapUrl": "https://maps.google.com/?cid=3382097235264236256&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Busan — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_60",
+    "city": "부산",
+    "gu": "금정구",
+    "name": "금송짬뽕",
+    "sub": "우동 · 부산광역시 남산동 115-30번지 301호 럭키남산 금정구 부산광역시",
+    "price": 4000,
+    "priceText": "우동 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 우동 4,000원.",
+    "rating": "구글 3.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "우동 4,000원",
+    "tel": "+82 51-513-9841",
+    "mapUrl": "https://maps.google.com/?cid=4196434900978522969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "우동",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "우동 in Busan — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_61",
+    "city": "부산",
+    "gu": "금정구",
+    "name": "생생모밀",
+    "sub": "칼국수 · 부산광역시 금정구 서동로 198",
+    "price": 4000,
+    "priceText": "칼국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 4,000원.",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "칼국수 4,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=1269916566900453185&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Busan — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_62",
+    "city": "부산",
+    "gu": "남구",
+    "name": "국수와보쌈",
+    "sub": "국수 · 부산광역시 남구 대연동 1364-2",
+    "price": 4000,
+    "priceText": "국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "국수 4,000원",
+    "tel": "+82 70-4102-8253",
+    "mapUrl": "https://maps.google.com/?cid=17993577393661075575&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Busan — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_부산_63",
+    "city": "부산",
+    "gu": "남구",
+    "name": "시장통 칼국수",
+    "sub": "칼국수 · 부산광역시 남구 대연제5동 수영로219번길 26",
+    "price": 4000,
+    "priceText": "칼국수 4,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 4,000원.",
+    "rating": "구글 4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "칼국수 4,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=17357575723848740313&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Busan — around ₩4,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_64",
+    "city": "인천",
+    "gu": "남동구",
+    "name": "황해모밀냉면",
+    "sub": "냉면 · 인천광역시 남동구 만수5동 895-41",
+    "price": 10000,
+    "priceText": "냉면 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 냉면 10,000원 (추정).",
+    "rating": "구글 4.4/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "냉면 10,000원 (추정)",
+    "tel": "+82 32-464-8349",
+    "mapUrl": "https://maps.google.com/?cid=5811905829185548121&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "냉면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "냉면 in Incheon — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_65",
+    "city": "인천",
+    "gu": "부평구",
+    "name": "함흥냉면",
+    "sub": "냉면 · 인천광역시 부평구 부평동 154-24",
+    "price": 10000,
+    "priceText": "냉면 10,000원 (추정)",
+    "trap": "공식 지정(백년가게) · 구글 영업 중 확인. 냉면 10,000원 (추정).",
+    "rating": "구글 3.9/5",
+    "verdict": "백년가게 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 10:00; 화요일: 오전 11:00 ~ 오후 10:00 …",
+    "menu": "냉면 10,000원 (추정)",
+    "tel": "+82 32-503-8054",
+    "mapUrl": "https://maps.google.com/?cid=4547498987364853330&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "백년가게",
+    "badgeKind": "gap",
+    "kind": "냉면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "냉면 in Incheon — around ₩10,000 (Centennial Store (gov)). Verified open on Google Maps.",
+    "enStatus": "Centennial Store (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_66",
+    "city": "인천",
+    "gu": "계양구",
+    "name": "짱꼬분식",
+    "sub": "국수 · 인천광역시 연수구 옥련동 285-1 짱구분식 1층",
+    "price": 3000,
+    "priceText": "국수 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 3,000원.",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:00; 화요일: 오전 11:00 ~ 오후 9:00 …",
+    "menu": "국수 3,000원",
+    "tel": "+82 32-889-9245",
+    "mapUrl": "https://maps.google.com/?cid=13752983861143847147&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Incheon — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_67",
+    "city": "인천",
+    "gu": "미추홀구",
+    "name": "김밥타운",
+    "sub": "칼국수 · 인천광역시",
+    "price": 3000,
+    "priceText": "칼국수 3,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 3,000원.",
+    "rating": "구글 4.1/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "칼국수 3,000원",
+    "tel": "+82 32-863-6690",
+    "mapUrl": "https://maps.google.com/?cid=84856779256557225&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Incheon — around ₩3,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_68",
+    "city": "인천",
+    "gu": "계양구",
+    "name": "잔치국수 냉면",
+    "sub": "냉면 · 인천광역시 계양구 효성동 628-4",
+    "price": 4300,
+    "priceText": "냉면 4,300원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 냉면 4,300원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 9:00; 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "냉면 4,300원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=9328347317078768188&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "냉면",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "냉면 in Incheon — around ₩4,300 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_69",
+    "city": "인천",
+    "gu": "남동구",
+    "name": "옥심국수",
+    "sub": "국수 · 인천광역시 남동구 구월동 당좌로 7",
+    "price": 4500,
+    "priceText": "국수 4,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,500원.",
+    "rating": "구글 3.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 4,500원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=15979997164701899586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 3.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Incheon — around ₩4,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_70",
+    "city": "인천",
+    "gu": "미추홀구",
+    "name": "성원멸치국수",
+    "sub": "국수 · 인천광역시 주안동 23-3번지 남구 인천광역시",
+    "price": 4500,
+    "priceText": "국수 4,500원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 4,500원.",
+    "rating": "구글 4/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 4,500원",
+    "tel": "+82 32-875-1600",
+    "mapUrl": "https://maps.google.com/?cid=14536310637930444515&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Incheon — around ₩4,500 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_71",
+    "city": "인천",
+    "gu": "계양구",
+    "name": "들꽃국시",
+    "sub": "국수 · 인천광역시 계산동 1085-2번지 상가동 101호 은행마을아주아파트 계양구 인천광역시",
+    "price": 5000,
+    "priceText": "국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 5,000원.",
+    "rating": "구글 평점 미등록",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 5,000원",
+    "tel": "+82 32-277-2900",
+    "mapUrl": "https://maps.google.com/?cid=5227800426649220978&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Unrated on Google",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Incheon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_72",
+    "city": "인천",
+    "gu": "계양구",
+    "name": "영우동",
+    "sub": "우동 · 인천광역시 임학동 28-28번지 1층 계양구 인천광역시",
+    "price": 5000,
+    "priceText": "우동 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 우동 5,000원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "우동 5,000원",
+    "tel": "+82 32-212-1888",
+    "mapUrl": "https://maps.google.com/?cid=5608797277976215990&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "우동",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "우동 in Incheon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_73",
+    "city": "인천",
+    "gu": "계양구",
+    "name": "장터칼국수",
+    "sub": "칼국수 · 인천광역시 계양구 효성동 273 78번지",
+    "price": 5000,
+    "priceText": "칼국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 5,000원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "칼국수 5,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=17783408843584940535&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Incheon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_74",
+    "city": "인천",
+    "gu": "남동구",
+    "name": "국수마을",
+    "sub": "국수 · 인천광역시 남동구 만수6동 담방로47번길 14-1",
+    "price": 5000,
+    "priceText": "국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 5,000원.",
+    "rating": "구글 4.5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 7:30; 화요일: 오전 10:30 ~ 오후 7:30 …",
+    "menu": "국수 5,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=997326632142443765&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Incheon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_75",
+    "city": "인천",
+    "gu": "남동구",
+    "name": "일품홍두깨손칼국수",
+    "sub": "칼국수 · 인천광역시 만수동 74-22번지 1층 남동구 인천광역시",
+    "price": 5000,
+    "priceText": "칼국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 5,000원.",
+    "rating": "구글 4.3/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "칼국수 5,000원",
+    "tel": "+82 32-461-5577",
+    "mapUrl": "https://maps.google.com/?cid=754471567862034342&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.3/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Incheon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_76",
+    "city": "인천",
+    "gu": "남동구",
+    "name": "해바라기국수집",
+    "sub": "국수 · 인천광역시 남동구 소래로 565",
+    "price": 5000,
+    "priceText": "국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 5,000원.",
+    "rating": "구글 4.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 9:30; 화요일: 오전 11:00 ~ 오후 9:30 …",
+    "menu": "국수 5,000원",
+    "tel": "+82 32-471-1700",
+    "mapUrl": "https://maps.google.com/?cid=472549013067142136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Incheon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_인천_77",
+    "city": "인천",
+    "gu": "부평구",
+    "name": "면사무소",
+    "sub": "국수 · 인천광역시 부평구 부평1동 부평문화로37번길 1",
+    "price": 5000,
+    "priceText": "국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 5,000원.",
+    "rating": "구글 4.1/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 9:00 ~ 오후 6:00; 화요일: 오전 9:00 ~ 오후 6:00 …",
+    "menu": "국수 5,000원",
+    "tel": "+82 32-509-8300",
+    "mapUrl": "https://maps.google.com/?cid=12476093100446156677&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Incheon — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_전주_78",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "백운면",
+    "sub": "칼국수 · 전북특별자치도 전주시 덕진구 금암동 757-9",
+    "price": 5000,
+    "priceText": "칼국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 5,000원.",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:30 ~ 오후 3:00, 오후 5:00~7:00; 화요일: 오전 10:30 ~ 오후 3:00, 오후 5:00~7:00 …",
+    "menu": "칼국수 5,000원",
+    "tel": "+82 63-277-1007",
+    "mapUrl": "https://maps.google.com/?cid=14475419046560304892&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Jeonju — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_전주_79",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "삼천동 옛날멸치국수",
+    "sub": "국수 · 전북특별자치도 전주시 완산구 삼천2동 650-5",
+    "price": 5000,
+    "priceText": "국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 5,000원.",
+    "rating": "구글 4.1/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "영업시간 미등록 (방문 전 확인)",
+    "menu": "국수 5,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=8321875467270473495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Jeonju — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_전주_80",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "하루국수",
+    "sub": "국수 · 전북특별자치도 전주시 완산구 효자로 67-11",
+    "price": 5000,
+    "priceText": "국수 5,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 5,000원.",
+    "rating": "구글 4.2/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 휴무일; 화요일: 오전 10:00 ~ 오후 9:00 …",
+    "menu": "국수 5,000원",
+    "tel": "+82 50-71473-0661",
+    "mapUrl": "https://maps.google.com/?cid=7318333762591373078&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Jeonju — around ₩5,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_전주_81",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "돈초야",
+    "sub": "우동 · 전북특별자치도 전주시 평화동1가",
+    "price": 5900,
+    "priceText": "우동 5,900원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 우동 5,900원.",
+    "rating": "구글 5/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 11:00; 화요일: 오전 11:00 ~ 오후 11:00 …",
+    "menu": "우동 5,900원",
+    "tel": "+82 10-2997-3593",
+    "mapUrl": "https://maps.google.com/?cid=987860646367403454&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "우동",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 5/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "우동 in Jeonju — around ₩5,900 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_전주_82",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "동래분식",
+    "sub": "칼국수 · 전주시 남부시장 6 동 풍남문 2길 53",
+    "price": 7000,
+    "priceText": "칼국수 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 7,000원.",
+    "rating": "구글 4.1/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 7:00 ~ 오후 7:00; 화요일: 휴무일 …",
+    "menu": "칼국수 7,000원",
+    "tel": "+82 63-288-4607",
+    "mapUrl": "https://maps.google.com/?cid=10527926010590932212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.1/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Jeonju — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_전주_83",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "맛자랑 팥고향집",
+    "sub": "칼국수 · 전북특별자치도 전주시 완산구 서학로 32-4",
+    "price": 7000,
+    "priceText": "칼국수 7,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 7,000원.",
+    "rating": "구글 4.2/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 8:00; 화요일: 오전 11:00 ~ 오후 8:00 …",
+    "menu": "칼국수 7,000원",
+    "tel": "+82 63-231-0993",
+    "mapUrl": "https://maps.google.com/?cid=9254315531835443071&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.2/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Jeonju — around ₩7,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_전주_84",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "만족",
+    "sub": "칼국수 · 전북특별자치도 전주시 완산구 풍남동 은행로 56",
+    "price": 8000,
+    "priceText": "칼국수 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 칼국수 8,000원.",
+    "rating": "구글 4.9/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 10:00 ~ 오후 10:00; 화요일: 오전 10:00 ~ 오후 10:00 …",
+    "menu": "칼국수 8,000원",
+    "tel": "",
+    "mapUrl": "https://maps.google.com/?cid=13901357277935269178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "칼국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.9/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "칼국수 in Jeonju — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
+  },
+  {
+    "id": "gsr_전주_85",
+    "city": "전주",
+    "gu": "전주시",
+    "name": "훈희국수",
+    "sub": "국수 · 전북특별자치도 전주시 덕진구 우아동3가 번지 1층 744-59",
+    "price": 8000,
+    "priceText": "국수 8,000원",
+    "trap": "공식 지정(착한가격) · 구글 영업 중 확인. 국수 8,000원.",
+    "rating": "구글 4.7/5",
+    "verdict": "착한가격 지정 · 구글 영업 중 확인",
+    "hours": "월요일: 오전 11:00 ~ 오후 3:00, 오후 5:00~8:00; 화요일: 오전 11:00 ~ 오후 3:00, 오후 5:00~8:00 …",
+    "menu": "국수 8,000원",
+    "tel": "+82 63-247-1275",
+    "mapUrl": "https://maps.google.com/?cid=13545896485429927768&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "mapLabel": "구글지도",
+    "sources": [],
+    "badge": "착한가격",
+    "badgeKind": "ok",
+    "kind": "국수",
+    "dong": "",
+    "closedDays": [],
+    "cautionDays": [],
+    "enRating": "Google 4.7/5",
+    "enHours": "See Google Maps for exact daily hours",
+    "enSummary": "국수 in Jeonju — around ₩8,000 (Good Price Certified (gov)). Verified open on Google Maps.",
+    "enStatus": "Good Price Certified (gov) · Verified open"
   }
 ]

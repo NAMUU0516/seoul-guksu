@@ -3,7 +3,7 @@
   "short_name": "국수값",
   "description": "국수값이 궁금하고 식상한 맛집 운운보단 현실 반응을 찾아서.",
   "id": "/seoul-guksu/",
-  "start_url": "/seoul-guksu/?v=1",
+  "start_url": "/seoul-guksu/?v=2",
   "scope": "/seoul-guksu/",
   "display": "standalone",
   "background_color": "#f6f1e7",
